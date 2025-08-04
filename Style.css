@@ -92,6 +92,10 @@ nav{
   font-size: 40px;
 }
 
+.head h2::first-letter{
+  color: red;
+}
+
 #head{
   display: flex;
 }
