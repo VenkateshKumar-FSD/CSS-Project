@@ -1,0 +1,95 @@
+$mycolor:white;
+$black:black;
+$font:22px;
+
+
+body{
+  margin: 0;
+  background-color: $black;
+}
+
+nav{
+  display: flex;
+  align-items: center;
+  border: 1px solid rgb(187, 184, 184);
+  position: sticky;
+  top: 5pxpx;
+  background-color: $mycolor;
+}
+
+.Nav-img{
+  height: 60px;
+  width: 100px;
+  padding-left: 50px;
+  padding-right: 150px;
+}
+
+.Nav-list a{
+  text-decoration: none;
+  color: $black;
+  padding: 28px;
+  font-size: $font;
+  font-weight: 500;
+}
+
+.Nav-Cart {
+  font-size: $font;
+  padding: 10px;
+  margin-left: 100px;
+  letter-spacing: 20px;
+}
+
+.container{
+  background-color: $black;
+  padding: 80px;
+  height: 100%;
+}
+
+.container h1{
+  color: $mycolor;
+  font-size: 25px;
+}
+
+.container h2{
+  color: $mycolor;
+  font-size: 40px;
+  line-height: 70px;
+}
+
+img{
+  height: 600px;
+  width: 100%;
+}
+
+#item{
+  height: 400px;
+  width: 300px;
+}
+
+.key{
+  height: 400px;
+  width: 600px;
+}
+
+.item{
+  float: left;
+  width: 40%;
+  @extend .container
+}
+
+.item p{
+  padding: 5px 0px;
+  color: $mycolor;
+}
+
+.btn{
+  height: 40px;
+  width: 100%;
+  border-radius: 8px;
+  font-size: $font;
+}
+
+.btn:hover{
+  background-color: $black;
+  color: $mycolor;
+}

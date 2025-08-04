@@ -1,0 +1,68 @@
+body{
+  margin: 0;
+}
+
+nav{
+  display: flex;
+  align-items: center;
+  border: 1px solid rgb(187, 184, 184);
+  position: sticky;
+  top: 5px;
+  background-color: beige;
+}
+
+.Nav-img{
+  height: 60px;
+  width: 100px;
+  padding-left: 50px;
+  padding-right: 150px;
+}
+
+.Nav-list a{
+  text-decoration: none;
+  color: black;
+  padding: 28px;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.Nav-Cart {
+  font-size: 20px;
+  padding: 10px;
+  margin-left: 100px;
+  letter-spacing: 20px;
+}
+
+.item{
+  height: 300px;
+  width: 300px;
+  padding: 30px;
+  padding-left: 80px;
+}
+
+.series{
+  display: grid;
+}
+
+.check{
+  margin: 12px 0px;
+}
+
+.section{
+  height: 340px;
+  width: 230px;
+  border: 1px solid rgb(182, 176, 176);
+  padding: 20px;
+  margin: 30px;
+  border-radius: 5px;
+}
+
+.items{
+  display: grid;
+  grid-template-columns: repeat(3,320px);
+}
+
+.container{
+  float: left;
+  width: 25%;
+}
