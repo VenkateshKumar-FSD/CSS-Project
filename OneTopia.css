@@ -7,8 +7,9 @@ nav {
   display: flex;
   align-items: center;
   border: 1px solid rgb(187, 184, 184);
-  position: sticky;
-  top: 0px;
+  position: fixed;
+  width: 100%;
+  top: 0;
   background-color: white;
 }
 
